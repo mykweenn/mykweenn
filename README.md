@@ -15,20 +15,18 @@ Full-cycle Game Developer focused on **Godot Engine (C# / GDScript)** and **Unit
 
 ### Tech Stack
 
-![C#](https://shields.io)
-![Godot Engine](https://shields.io)
-![Unity](https://shields.io)
-![.NET](https://shields.io)
-![Git](https://shields.io)
-![Python](https://shields.io)
+[![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
+[![Godot Engine](https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine)](#)
+[![Unity](https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white)](#)
+[![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 
 ### Featured Projects
 * **[2D Beat 'em up (Godot)](https://github.com)** — Custom combat mechanics, dialogue system, cutscenes, resource-driven architecture, and multi-bus audio setup.
 * **[itch.io Portfolio](https://mykweenn.itch.io/)** — Released game jam titles and prototypes (*Shattered*, *Object::D0P3L*, *Сказка.exe*, *Ghost Protocol*).
 
 ### Socials & Stats
-
-[![GitHub](https://shields.io)](https://github.com)
-[![Twitch](https://shields.io)](https://twitch.tv)
+[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=fff)](https://mastodon.social/deck/@mykweenn)
 
 ![GitHub Stats](https://vercel.app)
