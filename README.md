@@ -28,5 +28,3 @@ Full-cycle Game Developer focused on **Godot Engine (C# / GDScript)** and **Unit
 
 ### Socials & Stats
 [![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=fff)](https://mastodon.social/deck/@mykweenn)
-
-![GitHub Stats](https://vercel.app)
