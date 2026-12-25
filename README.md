@@ -24,7 +24,7 @@ Full-cycle Game Developer focused on **Godot Engine (C# / GDScript)** and **Unit
 
 ### Featured Projects
 * **[2D Beat 'em up (Godot)](https://github.com)** — Custom combat mechanics, dialogue system, cutscenes, resource-driven architecture, and multi-bus audio setup.
-* **[itch.io Portfolio](https://itch.io)** — Released game jam titles and prototypes (*Shattered*, *Object::D0P3L*, *Сказка.exe*, *Ghost Protocol*).
+* **[itch.io Portfolio](https://mykweenn.itch.io/)** — Released game jam titles and prototypes (*Shattered*, *Object::D0P3L*, *Сказка.exe*, *Ghost Protocol*).
 
 ### Socials & Stats
 
