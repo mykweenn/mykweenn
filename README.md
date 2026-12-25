@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Erel Shinzhin
 =====================================================================================================================================
 
-Game Developer i guess 
+Game Developer | Godot Engine (C# / GDScript) & Unity 
 ----------------------------------------
 
 I have been learning programming for about 5 years now. I started with HTML, CSS, and JS in university, I studied Python and C#. My friend invited me to my first job in IT. I always wanted to develop games, and now I am creating my own simple games on Godot Engine.
@@ -10,9 +10,9 @@ I have been learning programming for about 5 years now. I started with HTML, CSS
 
 
 
-*   🌍  I'm based in Gorno-Altaysk
+*   🌍  I'm based in Saratov
 *   ✉️  You can contact me at [erel5693@gmail.com](mailto:erel5693@gmail.com)
-*   🧠  I'm learning: Flutter, GDScript and Python
+*   🧠  I'm learning: Flutter and Python
 *   🤝  I'm open to collaborating on some intersting game projects
 *   ⚡  I prefer to improvise
 ### Skills
